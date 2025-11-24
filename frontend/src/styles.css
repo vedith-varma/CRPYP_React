@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #ff7e5f, #feb47b);
+  color: #333;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 300px;
+  background: linear-gradient(to bottom, #4facfe, #00f2fe);
+  padding: 20px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+  background: #f7f7f7;
+  overflow-y: auto;
+}
+
+.result-box {
+  background: linear-gradient(to right, #ffd700, #ffaf00);
+  color: black;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
